@@ -1,0 +1,5 @@
+{
+  "name": "CarteirinhaCheck",
+  "description": "Sistema simples para verificação de status de carteirinhas universitárias via upload de Excel.",
+  "requestFramePermissions": []
+}
